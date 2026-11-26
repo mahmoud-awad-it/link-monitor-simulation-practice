@@ -16,3 +16,5 @@ It supports the design in this repo: https://github.com/mahmoud-awad-it/multi-si
 Run: `python link_monitor_simulation.py`
 
 Author: Mahmoud Awad El Shahat, Egypt.
+
+Contact: awadmahmoud5040@gmail.com | https://linkedin.com/in/mahmoudawadelshahat
